@@ -1,9 +1,12 @@
 Team Name: Genius Code Ninja Queens
+
 Application Name: FoodFeed
+
 Technology Used:
 React
 Node + Express
 SQL
+
 Initial Features:
 As a user I need to be able to create an account
 As a user I need to be able to log in
