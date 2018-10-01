@@ -1,0 +1,18 @@
+Hands On Activity
+Submit a document with the following items:
+
+Scrum Master for next week
+
+Links to the Github Project board tasks assigned to you for this week and their status
+
+Links to the Github Project board tasks assigned to you for next week and descriptions of those tasks
+
+List at least 5 things the team did well and will continue doing.
+
+List at least 3 things the team did poorly and how you will mitigate them next sprint.
+
+List shout-outs to any team members for excelling in any way.
+
+What did you learn as a team this week?
+
+What did you learn as an individual this week?
